@@ -1,2 +1,8 @@
 # whiskerworks-identity-sdk
-WhiskerWorks identity sdk: part of the cat-commerce platform
+
+Owns the **identity** domain of WhiskerWorks.
+
+## Run
+```bash
+npm ci && npm run dev
+```
