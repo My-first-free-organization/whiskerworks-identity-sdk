@@ -1,5 +1,4 @@
 # Changelog
 
-## Sprint 5008 (2026-11-30 07:46)
-- water fountain: search service hardening
-- Retry policy aligned with platform defaults
+## Sprint 155
+- identity-sdk: maintenance and dependency updates (2026-12-02 08:01)
