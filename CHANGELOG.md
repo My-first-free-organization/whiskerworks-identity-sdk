@@ -1,4 +1,4 @@
 # Changelog
 
-## Sprint 179
-- identity-sdk: maintenance and dependency updates (2026-12-11 08:06)
+## Sprint 185
+- identity-sdk: maintenance and dependency updates (2026-12-15 14:47)
