@@ -1,4 +1,4 @@
 # Changelog
 
-## 0.4.0
-- identity improvements batch 3
+## Sprint 191
+- identity-sdk: maintenance and dependency updates (2026-12-18 10:11)
